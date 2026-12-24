@@ -1,10 +1,12 @@
 {
   "name": "EmpowerQuant",
-  "subtitle": "HPLC report extraction",
+  "subtitle": "Extracción de datos HPLC",
   "repo": "Empower-Cleaner",
   "citation": "EmpowerQuant: Convert Waters Empower PDF reports into tables",
   "mark": "assets/brand/empowerquant-mark.svg",
   "animation": "pending",
   "header_extra": "",
-  "license": "LICENSE"
+  "license": "LICENSE",
+  "what": "Acerca de",
+  "how": "Cómo funciona"
 }

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>EmpowerQuant — Extractor HPLC</title>
+  <title>EmpowerQuant: Extractor HPLC</title>
 
   <!-- Google Fonts: Roboto + Roboto Mono + Material Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -475,6 +475,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/empowerquant-favicon-32.png">
 <link rel="icon" type="image/svg+xml" sizes="any" href="assets/brand/empowerquant-mark.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/brand/empowerquant-icon-180.png">
+<link rel="stylesheet" href="assets/brand/shell.css">
 </head>
 <body class="hc-legacy">
 
@@ -487,12 +488,13 @@
       </div>
       <div>
         <h1>EmpowerQuant</h1>
-        <p class="brand-subtitle">HPLC report extraction</p>
+        <p class="brand-subtitle">Extracción de datos HPLC</p>
       </div>
     </div>
     <div class="hc-header-right">
-      <button type="button" class="btn-md-text-sm" data-hc-dialog="hc-about">What is EmpowerQuant?</button>
-      <button type="button" class="btn-md-text-sm" data-hc-dialog="hc-how">How it works</button>
+      <div class="hc-header-controls"></div>
+      <div class="hc-header-help"><button type="button" class="btn-md-text-sm" data-hc-dialog="hc-about">Acerca de</button>
+      <button type="button" class="btn-md-text-sm" data-hc-dialog="hc-how">Cómo funciona</button></div>
     </div>
   </header>
 <!-- /hostcell:header -->
@@ -555,8 +557,7 @@
     <!-- Tabla -->
     <div class="md-card">
       <h2 class="md-card-title">
-        Vista previa —
-        <span id="result-count">0</span> muestras
+        Vista previa: <span id="result-count">0</span> muestras
       </h2>
       <p class="md-card-subtitle" style="margin-bottom:12px">
         Ordenadas por Clona · Réplica · Tiempo
@@ -608,7 +609,7 @@
   <footer class="sig">
     <div class="sig-inner">
       <div class="sig-main">
-        <div>
+        <div class="sig-author">
           <p class="sig-person">Emiliano Balderas Ramírez</p>
           <p class="sig-role">Bioengineer · PhD candidate<br>Instituto de Biotecnología, UNAM</p>
           <ul class="sig-social">
@@ -619,21 +620,23 @@
         </div>
         <div class="sig-stage" data-sig-pending aria-hidden="true"></div>
       </div>
-      <nav class="sig-links" aria-label="Related software and project links">
-        <ul>
-          <li><a href="https://hostcell.app/" target="_blank" rel="noopener noreferrer">HostCell Lab Suite</a></li>
+      <nav class="sig-links" aria-label="Suite and project links">
+        <div class="sig-suite">
+          <a href="https://hostcell.app/" target="_blank" rel="noopener noreferrer"><span class="sig-suite-full">HostCell Lab Suite</span><span class="sig-suite-short">HostCell</span></a>
+          <details class="sig-apps" data-hc-apps><summary>Apps</summary><ul>
           <li><a href="https://ebalderasr.github.io/Clonalyzer-2/" target="_blank" rel="noopener noreferrer">Clonalyzer</a></li>
           <li><a href="https://ebalderasr.github.io/ysi-processor/" target="_blank" rel="noopener noreferrer">YSI Processor</a></li>
           <li><a href="https://ebalderasr.github.io/flowjo-sweetspot-web/" target="_blank" rel="noopener noreferrer">FlowJo Sweetspot</a></li>
           <li><a href="https://ebalderasr.github.io/PulseGrowth/" target="_blank" rel="noopener noreferrer">PulseGrowth</a></li>
           <li><a href="https://ebalderasr.github.io/CellSplit/" target="_blank" rel="noopener noreferrer">CellSplit</a></li>
           <li><a href="https://ebalderasr.github.io/BioReact-Lite/" target="_blank" rel="noopener noreferrer">BioReact Lite</a></li>
-        </ul>
-        <ul>
-          <li>EmpowerQuant</li>
-          <li><a href="https://github.com/ebalderasr/Empower-Cleaner" target="_blank" rel="noopener noreferrer">Source code</a></li>
-          <li><a href="https://github.com/ebalderasr/Empower-Cleaner/issues" target="_blank" rel="noopener noreferrer">Report an issue</a></li>
-          <li><a href="https://github.com/ebalderasr/Empower-Cleaner/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a></li>
+          </ul></details>
+        </div>
+        <ul class="sig-project">
+          <li class="sig-language"></li>
+          <li><a href="https://github.com/ebalderasr/Empower-Cleaner" target="_blank" rel="noopener noreferrer" aria-label="Source code">Code</a></li>
+          <li><a href="https://github.com/ebalderasr/Empower-Cleaner/issues" target="_blank" rel="noopener noreferrer" aria-label="Report an issue">Issues</a></li>
+          <li><a href="https://github.com/ebalderasr/Empower-Cleaner/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT</a></li>
           <li class="sig-cite"><button type="button" aria-expanded="false" aria-controls="sig-citation" data-sig-cite>Cite</button></li>
         </ul>
       </nav>
@@ -1055,12 +1058,12 @@ btnCopyExcel.addEventListener('click', async () => {
 
 <dialog id="hc-about" class="md-modal intro-modal" aria-labelledby="hc-about-title">
  <div class="md-modal-header"><h2 id="hc-about-title">EmpowerQuant</h2><button type="button" class="icon-btn" data-hc-close aria-label="Close">×</button></div>
- <div class="md-modal-body"><p class="intro-lead">Convert Waters Empower PDF reports into tables</p></div>
- <div class="md-modal-footer"><button type="button" class="btn-md-outlined" data-hc-close>Close</button><button type="button" class="btn-md-primary" data-hc-dialog="hc-how">How it works</button></div></dialog>
+ <div class="md-modal-body"><p class="intro-lead">Extrae concentraciones de reportes PDF de Waters Empower.</p></div>
+ <div class="md-modal-footer"><button type="button" class="btn-md-outlined" data-hc-close>Cerrar</button><button type="button" class="btn-md-primary" data-hc-dialog="hc-how">How it works</button></div></dialog>
 <dialog id="hc-how" class="md-modal intro-modal" aria-labelledby="hc-how-title">
- <div class="md-modal-header"><h2 id="hc-how-title">EmpowerQuant · Method</h2><button type="button" class="icon-btn" data-hc-close aria-label="Close">×</button></div>
- <div class="md-modal-body"><p>Select the PDF reports and extract concentrations. Review the resulting table before copying it to Excel or downloading CSV.</p></div>
- <div class="md-modal-footer"><button type="button" class="btn-md-outlined" data-hc-close>Close</button></div></dialog>
+ <div class="md-modal-header"><h2 id="hc-how-title">Cómo funciona</h2><button type="button" class="icon-btn" data-hc-close aria-label="Close">×</button></div>
+ <div class="md-modal-body"><p class="intro-lead">Carga los PDF y procesa los reportes. Revisa la tabla antes de descargar el CSV o copiarla a Excel.</p></div>
+ <div class="md-modal-footer"><button type="button" class="btn-md-outlined" data-hc-close>Cerrar</button></div></dialog>
 <script src="assets/brand/hostcell.js"></script>
 <script src="assets/brand/signature.js"></script>
 <script src="assets/brand/compat.js"></script>
