@@ -3,10 +3,8 @@
   "subtitle": "HPLC report extraction",
   "repo": "Empower-Cleaner",
   "citation": "EmpowerQuant: Convert Waters Empower PDF reports into tables",
-  "mark": "",
+  "mark": "assets/brand/empowerquant-mark.svg",
   "animation": "pending",
-  "legacy_mark": true,
   "header_extra": "",
-  "license": "LICENSE",
-  "logo_html": "<svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\"\n             stroke=\"currentColor\" stroke-width=\"2.2\"\n             stroke-linecap=\"round\" stroke-linejoin=\"round\">\n          <polyline points=\"2 19 6 19 8 11 11 7 14 11 16 19 20 19\"/>\n        </svg>"
+  "license": "LICENSE"
 }

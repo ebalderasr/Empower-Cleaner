@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <title>EmpowerQuant</title>
+  <desc>Una E abierta con un pico cromatográfico.</desc>
+  <g stroke="#1a73e8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M106 18H22V110H106 M22 64h28" stroke-width="9"/>
+    <path d="M44 92h16L72 44 84 92h24" stroke-width="5.5"/>
+  </g>
+</svg>
