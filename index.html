@@ -88,124 +88,6 @@
       margin: 0;
     }
 
-    /* ── Header ── */
-    .hc-header {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      height: var(--hc-header-height);
-      z-index: 1001;
-      background: rgba(255,255,255,0.97);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border-bottom: 1px solid var(--md-border);
-      box-shadow: 0 1px 8px rgba(60,64,67,.08);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      padding: 0 1.25rem;
-      overflow: hidden;
-    }
-
-    .hc-header-brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      min-width: 0;
-      flex: 1 1 auto;
-      overflow: hidden;
-    }
-
-    .hc-logo {
-      width: 44px;
-      height: 44px;
-      border-radius: 14px;
-      background: linear-gradient(135deg, #f0fdfa 0%, #ccfbf1 100%);
-      border: 1px solid #99f6e4;
-      box-shadow: var(--hc-shadow-sm);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .hc-logo-glyph {
-      color: var(--md-primary);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .hc-header-text {
-      min-width: 0;
-      flex: 1 1 auto;
-      display: flex;
-      align-items: center;
-      overflow: hidden;
-    }
-
-    .hc-title-line {
-      display: flex;
-      align-items: baseline;
-      gap: 0.65rem;
-      flex-wrap: wrap;
-      min-width: 0;
-    }
-
-    .hc-header h1 {
-      font-size: 1.08rem;
-      font-weight: 700;
-      color: var(--md-text);
-      margin: 0;
-      letter-spacing: -0.02em;
-      line-height: 1.15;
-      white-space: nowrap;
-    }
-
-    .hc-tagline {
-      font-size: 0.83rem;
-      color: var(--md-text-secondary);
-      margin: 0;
-      line-height: 1.2;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .hc-header-right {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      flex-shrink: 0;
-    }
-
-    .hc-suite-pill {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 0.55rem 0.85rem;
-      border-radius: 14px;
-      background: linear-gradient(135deg, #f0fdfa 0%, #ccfbf1 100%);
-      border: 1px solid #99f6e4;
-      box-shadow: var(--hc-shadow-sm);
-      text-decoration: none !important;
-      transition: transform 110ms ease, box-shadow 130ms ease, background 130ms ease;
-    }
-    .hc-suite-pill:hover {
-      transform: translateY(-1px);
-      box-shadow: var(--hc-shadow-md);
-      background: linear-gradient(135deg, #e4faf5 0%, #b2f5ea 100%);
-    }
-
-    .hc-suite-label {
-      font-size: 0.76rem;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      color: var(--md-primary);
-      white-space: nowrap;
-      text-transform: uppercase;
-    }
-
     /* ── Main ── */
     .md-main {
       max-width: 860px;
@@ -573,125 +455,48 @@
     #results-section > *:nth-child(2) { animation-delay: 0.10s; }
     #results-section > *:nth-child(3) { animation-delay: 0.16s; }
 
-    /* ── Footer ── */
-    .hc-footer {
-      position: fixed;
-      bottom: 0; left: 0; right: 0;
-      height: var(--hc-footer-height);
-      background: rgba(248,255,254,0.96);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border-top: 1px solid #d4eeec;
-      box-shadow: 0 -1px 8px rgba(60,64,67,0.07);
-      z-index: 9999;
-    }
-
-    .hc-footer-inner {
-      height: 100%;
-      padding: 0 1.6rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.5rem;
-      font-family: 'Roboto', sans-serif;
-    }
-
-    .hc-footer-suite { display: flex; flex-direction: column; gap: 1px; }
-
-    .hc-footer-name {
-      font-size: 0.83rem;
-      font-weight: 700;
-      color: var(--md-primary);
-      white-space: nowrap;
-    }
-
-    .hc-footer-slogan {
-      font-size: 0.67rem;
-      color: #5f6368;
-      white-space: nowrap;
-      font-style: italic;
-    }
-
-    .hc-footer-author {
-      font-size: 0.78rem;
-      color: #5f6368;
-      white-space: nowrap;
-      margin-left: auto;
-    }
-
-    .hc-footer-github {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 0.44rem 1.05rem;
-      border-radius: 999px;
-      background: #1e2330;
-      color: #ffffff !important;
-      font-size: 0.78rem;
-      font-weight: 600;
-      text-decoration: none !important;
-      transition: background 130ms ease, transform 110ms ease, box-shadow 130ms ease;
-      box-shadow: 0 1px 4px rgba(0,0,0,.20);
-      flex-shrink: 0;
-    }
-    .hc-footer-github:hover {
-      background: #2d3348;
-      transform: translateY(-1px);
-      box-shadow: 0 3px 9px rgba(0,0,0,.25);
-    }
-
     /* ── Responsive ── */
     @media (max-width: 900px) {
       :root { --hc-header-height: 80px; }
-      .hc-header { padding: 0 1rem; }
-      .hc-logo { width: 40px; height: 40px; }
-      .hc-header h1 { font-size: 0.98rem; }
-      .hc-tagline { font-size: 0.76rem; }
     }
 
     @media (max-width: 680px) {
       :root { --hc-header-height: 94px; --hc-footer-height: 76px; }
-      .hc-header { align-items: center; padding: 0 0.8rem; }
-      .hc-title-line { flex-direction: column; align-items: flex-start; gap: 0.2rem; }
-      .hc-header h1 { font-size: 0.9rem; }
-      .hc-tagline { font-size: 0.72rem; white-space: normal; }
       .md-main { padding: calc(var(--hc-header-height) + 16px) 14px calc(var(--hc-footer-height) + 16px); }
       .md-card { padding: 16px; }
       .md-action-bar { padding: 14px 16px; }
       .md-action-hint { margin-left: 0; }
-      .hc-footer-inner { padding: 0.45rem 0.9rem; flex-wrap: wrap; justify-content: flex-start; gap: 0.35rem 1rem; }
-      .hc-footer-author { margin-left: 0; }
-      .hc-footer-github { margin-left: auto; }
     }
   </style>
+<meta name="theme-color" content="#1a73e8">
+<link rel="stylesheet" href="assets/brand/hostcell.css">
+<link rel="stylesheet" href="assets/brand/compat.css">
+<link rel="stylesheet" href="assets/brand/signature.css">
 </head>
-<body>
+<body class="hc-legacy">
 
 <!-- ── Header ─────────────────────────────────────────────────────── -->
-<header class="hc-header">
-  <div class="hc-header-brand">
-    <div class="hc-logo" aria-hidden="true">
-      <span class="hc-logo-glyph">
+<!-- hostcell:header -->
+  <header class="hc-header">
+    <div class="hc-header-brand">
+      <div class="hc-logo" aria-hidden="true">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
              stroke="currentColor" stroke-width="2.2"
              stroke-linecap="round" stroke-linejoin="round">
           <polyline points="2 19 6 19 8 11 11 7 14 11 16 19 20 19"/>
         </svg>
-      </span>
-    </div>
-    <div class="hc-header-text">
-      <div class="hc-title-line">
+      </div>
+      <div>
         <h1>EmpowerQuant</h1>
-        <p class="hc-tagline">Extractor de concentraciones HPLC · Waters Empower → CSV</p>
+        <p class="brand-subtitle">HPLC report extraction</p>
       </div>
     </div>
-  </div>
-  <div class="hc-header-right">
-    <a class="hc-suite-pill" href="https://www.hostcell.app" target="_blank" rel="noopener noreferrer">
-      <span class="hc-suite-label">HostCell Lab Suite</span>
-    </a>
-  </div>
-</header>
+    <div class="hc-header-right">
+      <button type="button" class="btn-md-text-sm" data-hc-dialog="hc-about">What is EmpowerQuant?</button>
+      <button type="button" class="btn-md-text-sm" data-hc-dialog="hc-how">How it works</button>
+    </div>
+  </header>
+<!-- /hostcell:header -->
 
 <!-- ── Main ───────────────────────────────────────────────────────── -->
 <main class="md-main">
@@ -800,23 +605,47 @@
 </main>
 
 <!-- ── Footer ─────────────────────────────────────────────────────── -->
-<footer class="hc-footer">
-  <div class="hc-footer-inner">
-    <div class="hc-footer-suite">
-      <span class="hc-footer-name">HostCell Lab Suite</span>
-      <span class="hc-footer-slogan">Practical tools for high-performance biotechnology</span>
+<!-- hostcell:footer -->
+  <footer class="sig">
+    <div class="sig-inner">
+      <div class="sig-main">
+        <div>
+          <p class="sig-person">Emiliano Balderas Ramírez</p>
+          <p class="sig-role">Bioengineer · PhD candidate<br>Instituto de Biotecnología, UNAM</p>
+          <ul class="sig-social">
+            <li><a href="https://ebalderasr.github.io/ebalderasr/" target="_blank" rel="noopener noreferrer">Portfolio</a></li>
+            <li><a href="https://github.com/ebalderasr" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/emilianobalderas/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+        <div class="sig-stage" data-sig-pending aria-hidden="true"></div>
+      </div>
+      <nav class="sig-links" aria-label="Related software and project links">
+        <ul>
+          <li><a href="https://hostcell.app/" target="_blank" rel="noopener noreferrer">HostCell Lab Suite</a></li>
+          <li><a href="https://ebalderasr.github.io/Clonalyzer-2/" target="_blank" rel="noopener noreferrer">Clonalyzer</a></li>
+          <li><a href="https://ebalderasr.github.io/ysi-processor/" target="_blank" rel="noopener noreferrer">YSI Processor</a></li>
+          <li><a href="https://ebalderasr.github.io/flowjo-sweetspot-web/" target="_blank" rel="noopener noreferrer">FlowJo Sweetspot</a></li>
+          <li><a href="https://ebalderasr.github.io/PulseGrowth/" target="_blank" rel="noopener noreferrer">PulseGrowth</a></li>
+          <li><a href="https://ebalderasr.github.io/CellSplit/" target="_blank" rel="noopener noreferrer">CellSplit</a></li>
+          <li><a href="https://ebalderasr.github.io/BioReact-Lite/" target="_blank" rel="noopener noreferrer">BioReact Lite</a></li>
+        </ul>
+        <ul>
+          <li>EmpowerQuant</li>
+          <li><a href="https://github.com/ebalderasr/Empower-Cleaner" target="_blank" rel="noopener noreferrer">Source code</a></li>
+          <li><a href="https://github.com/ebalderasr/Empower-Cleaner/issues" target="_blank" rel="noopener noreferrer">Report an issue</a></li>
+          <li><a href="https://github.com/ebalderasr/Empower-Cleaner/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a></li>
+          <li class="sig-cite"><button type="button" aria-expanded="false" aria-controls="sig-citation" data-sig-cite>Cite</button></li>
+        </ul>
+      </nav>
+      <div id="sig-citation" class="sig-citation" hidden>
+        <p>Balderas Ramírez, E. <em>EmpowerQuant: Convert Waters Empower PDF reports into tables</em> [Computer software]. https://github.com/ebalderasr/Empower-Cleaner</p>
+        <button type="button" data-sig-copy>Copy</button>
+        <a href="CITATION.cff" download>CITATION.cff</a>
+      </div>
     </div>
-    <span class="hc-footer-author">© Emiliano Balderas Ramírez</span>
-    <a href="https://github.com/ebalderasr/Empower-Cleaner" class="hc-footer-github"
-       target="_blank" rel="noopener noreferrer">
-      <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15"
-           viewBox="0 0 24 24" fill="currentColor" aria-label="GitHub">
-        <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
-      </svg>
-      Ver en GitHub
-    </a>
-  </div>
-</footer>
+  </footer>
+<!-- /hostcell:footer -->
 
 <script>
 'use strict';
@@ -1224,5 +1053,17 @@ btnCopyExcel.addEventListener('click', async () => {
   }
 });
 </script>
+
+<dialog id="hc-about" class="md-modal intro-modal" aria-labelledby="hc-about-title">
+ <div class="md-modal-header"><h2 id="hc-about-title">EmpowerQuant</h2><button type="button" class="icon-btn" data-hc-close aria-label="Close">×</button></div>
+ <div class="md-modal-body"><p class="intro-lead">Convert Waters Empower PDF reports into tables</p></div>
+ <div class="md-modal-footer"><button type="button" class="btn-md-outlined" data-hc-close>Close</button><button type="button" class="btn-md-primary" data-hc-dialog="hc-how">How it works</button></div></dialog>
+<dialog id="hc-how" class="md-modal intro-modal" aria-labelledby="hc-how-title">
+ <div class="md-modal-header"><h2 id="hc-how-title">EmpowerQuant · Method</h2><button type="button" class="icon-btn" data-hc-close aria-label="Close">×</button></div>
+ <div class="md-modal-body"><p>Select the PDF reports and extract concentrations. Review the resulting table before copying it to Excel or downloading CSV.</p></div>
+ <div class="md-modal-footer"><button type="button" class="btn-md-outlined" data-hc-close>Close</button></div></dialog>
+<script src="assets/brand/hostcell.js"></script>
+<script src="assets/brand/signature.js"></script>
+<script src="assets/brand/compat.js"></script>
 </body>
 </html>
